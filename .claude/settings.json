@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "slack": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-slack"],
+      "env": {
+        "SLACK_BOT_TOKEN": "xoxb-tu-token-aquí",
+        "SLACK_TEAM_ID": "T0XXXXXXX"
+      }
+    }
+  }
+}
